@@ -1,0 +1,231 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "customer1",
+      "password": "123456",
+      "name": "Budi Santoso",
+      "email": "budi@gmail.com",
+      "phone": "081234567890"
+    },
+    {
+      "id": "2",
+      "username": "customer2",
+      "password": "654321",
+      "name": "Siti Rahma",
+      "email": "siti@example.com",
+      "phone": "081987654321"
+    },
+    {
+      "id": "6ed6",
+      "name": "Muhammad Rosyid",
+      "email": "rosyid@gmail.com",
+      "phone": "082140994786",
+      "password": "123456"
+    }
+  ],
+  "providers": [
+    {
+      "id": "1",
+      "name": "Telkomsel",
+      "logo": "https://images.seeklogo.com/logo-png/41/1/telkomsel-logo-png_seeklogo-410695.png",
+      "packages": [
+        {
+          "id": "tsel_h1",
+          "label": "Internet Harian",
+          "data": "5 GB",
+          "validity": "7 hari",
+          "price": 25000
+        },
+        {
+          "id": "tsel_m1",
+          "label": "Internet Bulanan",
+          "data": "30 GB",
+          "validity": "30 hari",
+          "price": 120000
+        },
+        {
+          "id": "tsel_s1",
+          "label": "Streaming",
+          "data": "10 GB",
+          "validity": "14 hari",
+          "price": 45000
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "XL",
+      "logo": "https://images.seeklogo.com/logo-png/29/1/xl-axiata-2016-logo-png_seeklogo-298857.png",
+      "packages": [
+        {
+          "id": "xl_h1",
+          "label": "Internet Harian",
+          "data": "3 GB",
+          "validity": "1 hari",
+          "price": 7000
+        },
+        {
+          "id": "xl_m1",
+          "label": "Internet Bulanan",
+          "data": "25 GB",
+          "validity": "30 hari",
+          "price": 90000
+        },
+        {
+          "id": "xl_v1",
+          "label": "Video Streaming",
+          "data": "8 GB",
+          "validity": "14 hari",
+          "price": 40000
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Indosat",
+      "logo": "https://images.seeklogo.com/logo-png/27/1/indosat-ooredoo-logo-png_seeklogo-270854.png",
+      "packages": [
+        {
+          "id": "is_h1",
+          "label": "Internet Harian",
+          "data": "2 GB",
+          "validity": "1 hari",
+          "price": 8000
+        },
+        {
+          "id": "is_m1",
+          "label": "Internet Bulanan",
+          "data": "20 GB",
+          "validity": "30 hari",
+          "price": 85000
+        },
+        {
+          "id": "is_n1",
+          "label": "Night Package",
+          "data": "15 GB",
+          "validity": "30 hari",
+          "price": 50000
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Smartfren",
+      "logo": "https://images.seeklogo.com/logo-png/48/1/smartfren-logo-png_seeklogo-481763.png",
+      "packages": [
+        {
+          "id": "sf_h1",
+          "label": "Internet Harian",
+          "data": "1 GB",
+          "validity": "1 hari",
+          "price": 5000
+        },
+        {
+          "id": "sf_m1",
+          "label": "Unlimited Bulanan",
+          "data": "Unlimited",
+          "validity": "30 hari",
+          "price": 100000
+        },
+        {
+          "id": "sf_s1",
+          "label": "Sosmed Pack",
+          "data": "Unlimited Sosmed",
+          "validity": "30 hari",
+          "price": 30000
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Tri (3)",
+      "logo": "https://imgop.itemku.com/?url=https%3A%2F%2Fd1x91p7vw3vuq8.cloudfront.net%2Fweb%2F20201012%2F7b49ea38bb9205b3314548478001f1062930d5df50fb2d789a9400eb4750986d_thumb.jpg&w=1033&q=10",
+      "packages": [
+        {
+          "id": "tri_h1",
+          "label": "Internet Harian",
+          "data": "2 GB",
+          "validity": "1 hari",
+          "price": 6000
+        },
+        {
+          "id": "tri_m1",
+          "label": "Internet Bulanan",
+          "data": "20 GB",
+          "validity": "30 hari",
+          "price": 85000
+        },
+        {
+          "id": "tri_g1",
+          "label": "Gamer Pack",
+          "data": "10 GB",
+          "validity": "14 hari",
+          "price": 40000
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TRX-1761016613177",
+      "userId": "6ed6",
+      "phone": "082140994786",
+      "provider": "Telkomsel",
+      "total": 120000,
+      "date": "2025-10-21T03:16:53.177Z",
+      "status": "Sukses",
+      "items": [
+        {
+          "id": "tsel_m1",
+          "label": "Internet Bulanan",
+          "data": "30 GB",
+          "validity": "30 hari",
+          "price": 120000,
+          "provider": "Telkomsel",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TRX-1761016991719",
+      "userId": "6ed6",
+      "phone": "082140994786",
+      "provider": "Telkomsel",
+      "total": 45000,
+      "date": "2025-10-21T03:23:11.719Z",
+      "status": "Sukses",
+      "items": [
+        {
+          "id": "tsel_s1",
+          "label": "Streaming",
+          "data": "10 GB",
+          "validity": "14 hari",
+          "price": 45000,
+          "provider": "Telkomsel",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "TRX-1761017247514",
+      "userId": "6ed6",
+      "phone": "082140994786",
+      "provider": "Telkomsel",
+      "total": 120000,
+      "date": "2025-10-21T03:27:27.514Z",
+      "status": "Sukses",
+      "items": [
+        {
+          "id": "tsel_m1",
+          "label": "Internet Bulanan",
+          "data": "30 GB",
+          "validity": "30 hari",
+          "price": 120000,
+          "provider": "Telkomsel",
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}
