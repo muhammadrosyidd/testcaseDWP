@@ -12,13 +12,14 @@ Currently, two official plugins are available:
 2.Buka folder dan buka terminal lalu jalankan
   ```
   npm install
+  ```
 
 3.Jalankan mock API server lokal menggunakan JSON Server
   ```
   npx json-server --watch db.json --port 5000
-
+  ```
 4.Jalankan aplikasi dengan perintah
   ```
   npm run dev
-
+  ```
 5.Selesai, aplikasi bisa dijalankan
